@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" role="img" aria-label="Bidya Bhushan Nanda — Full-Stack and Systems Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <pattern id="dots-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#c8d1da"/>
+    </pattern>
+    <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.8"/>
+    </linearGradient>
+    <mask id="grid-mask-light">
+      <rect width="880" height="144" fill="url(#fade-light)"/>
+    </mask>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="879" height="143" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect width="880" height="144" fill="url(#bg-light)"/>
+    <rect width="880" height="144" fill="url(#dots-light)" mask="url(#grid-mask-light)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="143" rx="10" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Top metadata bar -->
+  <text x="34" y="33" fill="#656d76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">DELHI, IN · FULL-STACK &amp; SYSTEMS</text>
+
+  <text x="830" y="33" text-anchor="end" fill="#57606a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Vnear Labs · AB Connectz</text>
+  <circle cx="842" cy="29.5" r="6" fill="#1a7f37" fill-opacity="0.14"/>
+  <circle cx="842" cy="29.5" r="3" fill="#1a7f37"/>
+
+  <!-- Subtle architectural divider -->
+  <line x1="34" y1="48" x2="846" y2="48" stroke="#e5e9ee" stroke-width="1"/>
+
+  <!-- Hero typography -->
+  <text x="34" y="86" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.5">Bidya Bhushan Nanda</text>
+  <text x="34" y="113" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Mobile products, embedded Linux bring-up, and local-first tools.</text>
+
+  <!-- Bottom-right domain -->
+  <text x="846" y="113" text-anchor="end" fill="#656d76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">bidyabhushan.in</text>
+</svg>

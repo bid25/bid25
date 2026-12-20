@@ -1,46 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" role="img" aria-label="Bidya Bhushan Nanda — Full-Stack and Systems Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 162" width="880" height="162" role="img" aria-label="Bidya Bhushan Nanda - Full-Stack and Systems Engineer">
   <defs>
-    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#121922"/>
-    </linearGradient>
-    <pattern id="dots-dark" width="16" height="16" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363d"/>
+    <pattern id="grid-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#185a43"/>
     </pattern>
     <linearGradient id="fade-dark" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.85"/>
     </linearGradient>
     <mask id="grid-mask-dark">
-      <rect width="880" height="144" fill="url(#fade-dark)"/>
+      <rect x="2" y="34" width="870" height="120" fill="url(#fade-dark)"/>
     </mask>
     <clipPath id="card-clip-dark">
-      <rect x="0.5" y="0.5" width="879" height="143" rx="10"/>
+      <rect x="2" y="2" width="870" height="152" rx="2"/>
     </clipPath>
   </defs>
 
+  <!-- Crisp neo-brutalist offset shadow -->
+  <rect x="6" y="6" width="870" height="152" rx="2" fill="#FF5C8A" fill-opacity="0.88"/>
+
+  <!-- Main terminal emerald card surface -->
   <g clip-path="url(#card-clip-dark)">
-    <rect width="880" height="144" fill="url(#bg-dark)"/>
-    <rect width="880" height="144" fill="url(#dots-dark)" mask="url(#grid-mask-dark)"/>
+    <rect x="2" y="2" width="870" height="152" fill="#06231A"/>
+    <rect x="2" y="34" width="870" height="120" fill="url(#grid-dark)" mask="url(#grid-mask-dark)"/>
+
+    <!-- Top chrome bar -->
+    <rect x="2" y="2" width="870" height="32" fill="#0B3D2E"/>
+    <line x1="2" y1="34" x2="872" y2="34" stroke="#1b614b" stroke-width="1.5"/>
   </g>
 
-  <rect x="0.5" y="0.5" width="879" height="143" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="870" height="152" rx="2" fill="none" stroke="#1f6d54" stroke-width="2"/>
 
-  <!-- Top metadata bar -->
-  <text x="34" y="33" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4">DELHI, IN · FULL-STACK &amp; SYSTEMS</text>
+  <!-- Top bar metadata -->
+  <text x="26" y="22" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11"><tspan fill="#FFD93B" font-weight="700" letter-spacing="1.4">BIDYABHUSHAN.IN</tspan><tspan fill="#89b8a8" font-size="10.5" letter-spacing="1.0" dx="14">// DELHI, IN · FULL-STACK &amp; SYSTEMS</tspan></text>
 
-  <text x="830" y="33" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11">Vnear Labs · AB Connectz</text>
-  <circle cx="842" cy="29.5" r="6" fill="#3fb950" fill-opacity="0.18"/>
-  <circle cx="842" cy="29.5" r="3" fill="#3fb950"/>
+  <text x="832" y="22" text-anchor="end" fill="#FFF6C2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.4">Vnear Labs · AB Connectz</text>
+  <rect x="842" y="14" width="8" height="8" fill="#FFD93B"/>
 
-  <!-- Subtle architectural divider -->
-  <line x1="34" y1="48" x2="846" y2="48" stroke="#21262d" stroke-width="1"/>
+  <!-- Signature bidyabhushan.in geometric motifs: pink zigzag + triangle -->
+  <path d="M746 66 L757 53 L768 66 L779 53 L790 66 L801 53 L812 66 L823 53" fill="none" stroke="#FF5C8A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="828,96 845,127 811,127" fill="#0B3D2E" stroke="#FFD93B" stroke-width="2.2" stroke-linejoin="miter"/>
 
-  <!-- Hero typography -->
-  <text x="34" y="86" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-0.5">Bidya Bhushan Nanda</text>
-  <text x="34" y="113" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Mobile products, embedded Linux bring-up, and local-first tools.</text>
+  <!-- Hero Name Lockup: inverted BIDYA block + BHUSHAN NANDA + pink cursor -->
+  <rect x="29" y="58" width="102" height="36" fill="#FF5C8A"/>
+  <rect x="26" y="55" width="102" height="36" fill="#FFD93B"/>
+  <text x="77" y="81" text-anchor="middle" fill="#06231A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="800" letter-spacing="1.2">BIDYA</text>
 
-  <!-- Bottom-right domain -->
-  <text x="846" y="113" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">bidyabhushan.in</text>
+  <text x="144" y="81" fill="#FFF6C2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="0.8">BHUSHAN NANDA<tspan fill="#FF5C8A">_</tspan></text>
+
+  <!-- Left-bordered subtitle -->
+  <rect x="26" y="110" width="4" height="22" fill="#FFD93B"/>
+  <text x="40" y="126" fill="#c6dfd5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="400">Mobile products, embedded Linux bring-up, and local-first tools.</text>
 </svg>
